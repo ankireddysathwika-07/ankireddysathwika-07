@@ -24,20 +24,19 @@
 
 ```python
 class Sathwika:
-    def __init__(self):
-        self.name        = "Ankireddy Sathwika"
-        self.username    = "ankireddysathwika-07"
-        self.role        = "Aspiring Full Stack Developer & AI Enthusiast"
-        self.education   = "Computer Science Student"
-        self.interests   = ["Full Stack Development", "Artificial Intelligence",
-                            "Open Source", "Problem Solving"]
-        self.currently   = "Building projects & sharpening skills 💡"
-        self.goals       = "Land a great internship & contribute to real-world tech"
+    ## 🚀 About Me
 
-    def say_hi(self):
-        print("Thanks for dropping by! Let's build something amazing together 🚀")
+🎓 Computer Science Engineering Student
 
-me = Sathwika()
+💻 Passionate about Full Stack Development and Software Engineering
+
+🌱 Currently learning Java, Python, React, and AI technologies
+
+🚀 Building projects to improve problem-solving and development skills
+
+🤝 Interested in internships, collaboration, and open-source contributions
+
+🎯 Goal: To become a skilled Software Engineer and build impactful real-world applications
 me.say_hi()
 ```
 
