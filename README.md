@@ -23,7 +23,6 @@
 ## 🚀 About Me
 
 ```python
-class Sathwika:
     ## 🚀 About Me
 
 🎓 Computer Science Engineering Student
@@ -37,7 +36,7 @@ class Sathwika:
 🤝 Interested in internships, collaboration, and open-source contributions
 
 🎯 Goal: To become a skilled Software Engineer and build impactful real-world applications
-me.say_hi()
+
 ```
 
 ---
